@@ -12,6 +12,7 @@ This repository holds the roadmap prepared for Module 8 (product roadmapping) of
 | Live roadmap (timeline, board, Now / Next / Later) | **Projects** tab of this repository → *InnoSoft Roadmap 2027–2028 (study project)* |
 | One issue per roadmap item, with WSJF score, squad, horizon and phase plan | **Issues** tab (11 open, 3 closed as not planned) |
 | Items grouped by planned start quarter | **Milestones** (Q1 2027 start … Q2 2028 start) |
+| Gantt chart with dependencies | [Section below](#gantt-chart-with-dependencies) |
 | Submitted coursework (Tasks 1–5) | [`docs/`](docs/) |
 
 ### Project views
@@ -39,6 +40,31 @@ This repository holds the roadmap prepared for Module 8 (product roadmapping) of
 | 11 | 5 · Integration with New Bank D | Integrations | Later | Idea | 3 Apr – 29 Sep 2028 | 1.63 | CEO / Founders |
 
 WSJF = cost of delay ÷ job size. Rank orders the backlog; the start dates also reflect squad capacity, dependencies and partner readiness, so the timeline is not a pure WSJF sort.
+
+## Gantt chart with dependencies
+
+![Gantt chart of the InnoSoft roadmap by delivery phase, with dependency arrows D1–D14](docs/InnoSoft_Gantt_dependencies.png)
+
+Bars show the delivery phases from the Task 4 roadmap plan: discovery (blue), planning (yellow), implementation (red) and post-launch review / Gate 4 (grey). Arrows D1–D14 are the dependencies below. Rejected items are not shown. Vector version: [`docs/InnoSoft_Gantt_dependencies.svg`](docs/InnoSoft_Gantt_dependencies.svg).
+
+| ID | From | To | Type | What | When |
+|---|---|---|---|---|---|
+| D1 | 6 · Security audit | 13 · Spending categorisation | Blocks start | Privacy clearance to train on historical data | End Apr 2027 |
+| D2 | 6 · Security audit | 2 · Bank A | Due diligence | Remediation plan for the bank's due diligence | Feb 2027 |
+| D3 | 6 · Security audit | 3 · Bank B | Due diligence | Full security evidence for the bank's due diligence | Jun 2027 |
+| D4 | 11 · Cross-platform | 13 · Spending categorisation | Release | Same-day releases on iOS and Android | From end Mar 2027 |
+| D5 | 11 · Cross-platform | 10 · Advanced reporting | Release | Same-day releases on iOS and Android | From end Mar 2027 |
+| D6 | 13 · Spending categorisation | 10 · Advanced reporting | Data quality | Correct categories for trends and tax summary | Jul 2027 |
+| D7 | 13 · Spending categorisation | 1 · Budgeting redesign | Data quality | Budgeting discovery runs on correct categories | Aug 2027 |
+| D8 | 8 · Architecture (slice) | 2 · Bank A | Readiness | Bank A load tests by the Platform squad | Aug–Sep 2027 |
+| D9 | 2 · Bank A | 3 · Bank B | Shared squad | Bank B build starts when Bank A is live | 1 Oct 2027 |
+| D10 | 8 · Architecture | 3 · Bank B | Readiness | Full architecture work before Bank B goes live | Q4 2027 |
+| D11 | 8 · Architecture | 5 · Bank D | Readiness | Scalability in place before the next bank | Q4 2027 |
+| D12 | 10 · Advanced reporting | 7 · Marketing / SEO | Shared squad | CMS overhaul after Advanced reporting launch | Jan 2028 |
+| D13 | 3 · Bank B | 9 · Coinbase | Shared squad | Coinbase build after Bank B launch | Apr 2028 |
+| D14 | 9 · Coinbase | 5 · Bank D | Shared squad | Bank D build after Coinbase (unless the Oct 2027 fallback is used) | Jul 2028 |
+
+External constraint: the Data Engineering team is booked until 1 Jul 2027, so Advanced reporting implementation starts then (purple marker).
 
 ### Assessed and rejected
 
