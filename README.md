@@ -13,6 +13,7 @@ This repository holds the roadmap prepared for Module 8 (product roadmapping) of
 | One issue per roadmap item, with WSJF score, squad, horizon and phase plan | **Issues** tab (11 open, 3 closed as not planned) |
 | Items grouped by planned start quarter | **Milestones** (Q1 2027 start … Q2 2028 start) |
 | Gantt chart with dependencies | [Section below](#gantt-chart-with-dependencies) |
+| Business case (Task 2, deck slide 5) | [Section below](#business-case) |
 | Submitted coursework (Tasks 1–5) | [`docs/`](docs/) |
 
 ### Project views
@@ -74,15 +75,28 @@ External constraint: the Data Engineering team is booked until 1 Jul 2027, so Ad
 | 14 · Tax advisory services | 0.54 | Tax advice is reserved to licensed advisers under the German Tax Advisory Act (StBerG); the need is covered by the tax summary in Advanced reporting. |
 | 4 · Integration with Regional Bank C | 0.30 | Lowest score; the bank has not committed and the work would be a one-off API. Revisit only if the bank commits. |
 
+## Business case
+
+Three-year return from each item's go-live, built from the six Task 2 P/O statements. All figures are planning estimates for a fictional company.
+
+| Tranche | Investment | Benefit per year (run rate) | Run-rate payback | 3-yr ROI |
+|---|---:|---:|---:|---:|
+| Committed now: P/O 1–4, plus discovery for P/O 5 and 6 | €1,185k | ≈ €1,351k | ≈ 11 months | +202% |
+| Reserved: builds for P/O 5 (reporting) and P/O 6 (Bank B), released only if their gates pass | €600k | ≈ €274k | ≈ 26 months | +17% |
+| Portfolio | €1,785k | ≈ €1,625k | ≈ 13 months | +140% (cash only +55%) |
+
+Break-even for the reserved builds: a 10.7% reporting share of Premium cancellations (the gate requires ≥ 20%) and 1.9% Bank B activation (base case 2%). Method: undiscounted, running costs excluded; bank revenue ramps over 18 months, so Bank A's ramped payback is ≈ 19 months. Avoided BaFin risk is an expected value, so a cash-only ROI is shown as well. Workings: [`docs/InnoSoft_Task2_Business_Case_v1.0.pdf`](docs/InnoSoft_Task2_Business_Case_v1.0.pdf).
+
 ## Coursework in `docs/`
 
 | File | Content |
 |---|---|
 | `InnoSoft_Task1_Stakeholder_Map_v1.2.pdf` | Stakeholder map |
-| `InnoSoft_Task2_PO_Statements_v1.3.pdf` | Problem / opportunity statements |
+| `InnoSoft_Task2_PO_Statements_v1.4.pdf` | Problem / opportunity statements |
+| `InnoSoft_Task2_Business_Case_v1.0.pdf` | Business-case calculation (record of the sheet values) |
 | `InnoSoft_Task3_WSJF_v1.2.pdf` | WSJF prioritisation |
 | `InnoSoft_Task4_Roadmap_Plan_v1.0.pdf` | Roadmap plan (phases, gates, dependencies) |
-| `InnoSoft_Task5_Presentation_v1.1.pdf` | Final presentation (image-based copy) |
+| `InnoSoft_Task5_Presentation_v1.3.pdf` | Final presentation: 12 slides plus appendix A1–A9 |
 
 ---
 
